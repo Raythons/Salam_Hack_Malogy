@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <!-- Background circle -->
+  <circle cx="100" cy="100" r="80" fill="url(#gradient1)" opacity="0.1"/>
+  
+  <!-- Target rings -->
+  <circle cx="100" cy="100" r="60" stroke="url(#gradient2)" stroke-width="4" fill="none" opacity="0.3"/>
+  <circle cx="100" cy="100" r="45" stroke="url(#gradient2)" stroke-width="4" fill="none" opacity="0.5"/>
+  <circle cx="100" cy="100" r="30" stroke="url(#gradient2)" stroke-width="4" fill="none" opacity="0.7"/>
+  <circle cx="100" cy="100" r="15" fill="url(#gradient2)"/>
+  
+  <!-- Arrow -->
+  <path d="M160 40 L100 100" stroke="url(#gradient3)" stroke-width="3" stroke-linecap="round"/>
+  <path d="M160 40 L150 55 L165 50 Z" fill="url(#gradient3)"/>
+  
+  <!-- Sparkles -->
+  <circle cx="50" cy="60" r="4" fill="#4ade80"/>
+  <circle cx="150" cy="140" r="3" fill="#4ade80"/>
+  <circle cx="60" cy="150" r="5" fill="#4ade80" opacity="0.6"/>
+  
+  <!-- Stars -->
+  <path d="M170 80 L172 85 L177 85 L173 88 L175 93 L170 90 L165 93 L167 88 L163 85 L168 85 Z" fill="#4ade80" opacity="0.8"/>
+  <path d="M40 120 L41 123 L44 123 L42 125 L43 128 L40 126 L37 128 L38 125 L36 123 L39 123 Z" fill="#4ade80" opacity="0.6"/>
+  
+  <defs>
+    <linearGradient id="gradient1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4ade80"/>
+      <stop offset="100%" stop-color="#22c55e"/>
+    </linearGradient>
+    <linearGradient id="gradient2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4ade80"/>
+      <stop offset="100%" stop-color="#16a34a"/>
+    </linearGradient>
+    <linearGradient id="gradient3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22c55e"/>
+      <stop offset="100%" stop-color="#16a34a"/>
+    </linearGradient>
+  </defs>
+</svg>

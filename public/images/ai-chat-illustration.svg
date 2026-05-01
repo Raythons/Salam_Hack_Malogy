@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <!-- Background glow -->
+  <circle cx="100" cy="100" r="70" fill="url(#aiGradient1)" opacity="0.15"/>
+  
+  <!-- Brain outline -->
+  <ellipse cx="100" cy="90" rx="45" ry="40" stroke="url(#aiGradient2)" stroke-width="3" fill="none"/>
+  
+  <!-- Neural connections -->
+  <circle cx="80" cy="80" r="8" fill="url(#aiGradient2)" opacity="0.8"/>
+  <circle cx="120" cy="75" r="6" fill="url(#aiGradient2)" opacity="0.6"/>
+  <circle cx="100" cy="100" r="10" fill="url(#aiGradient2)"/>
+  <circle cx="85" cy="105" r="5" fill="url(#aiGradient2)" opacity="0.7"/>
+  <circle cx="115" cy="95" r="7" fill="url(#aiGradient2)" opacity="0.8"/>
+  
+  <!-- Connection lines -->
+  <line x1="80" y1="80" x2="100" y2="100" stroke="url(#aiGradient2)" stroke-width="2" opacity="0.5"/>
+  <line x1="120" y1="75" x2="100" y2="100" stroke="url(#aiGradient2)" stroke-width="2" opacity="0.5"/>
+  <line x1="85" y1="105" x2="100" y2="100" stroke="url(#aiGradient2)" stroke-width="2" opacity="0.5"/>
+  <line x1="115" y1="95" x2="100" y2="100" stroke="url(#aiGradient2)" stroke-width="2" opacity="0.5"/>
+  
+  <!-- Chat bubbles -->
+  <rect x="130" y="120" width="45" height="25" rx="10" fill="url(#aiGradient2)"/>
+  <polygon points="135,145 140,145 130,155" fill="url(#aiGradient2)"/>
+  
+  <rect x="30" y="130" width="40" height="22" rx="8" fill="#e5e7eb"/>
+  <polygon points="65,152 60,152 70,160" fill="#e5e7eb"/>
+  
+  <!-- Sparkles -->
+  <circle cx="50" cy="50" r="4" fill="#4ade80"/>
+  <circle cx="160" cy="60" r="3" fill="#4ade80"/>
+  <circle cx="40" cy="100" r="3" fill="#4ade80" opacity="0.6"/>
+  <circle cx="165" cy="100" r="4" fill="#4ade80" opacity="0.7"/>
+  
+  <!-- Stars -->
+  <path d="M155 45 L157 50 L162 50 L158 53 L160 58 L155 55 L150 58 L152 53 L148 50 L153 50 Z" fill="#4ade80" opacity="0.9"/>
+  
+  <defs>
+    <linearGradient id="aiGradient1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4ade80"/>
+      <stop offset="100%" stop-color="#22c55e"/>
+    </linearGradient>
+    <linearGradient id="aiGradient2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4ade80"/>
+      <stop offset="100%" stop-color="#16a34a"/>
+    </linearGradient>
+  </defs>
+</svg>
